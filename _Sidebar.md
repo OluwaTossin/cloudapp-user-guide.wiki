@@ -1,11 +1,11 @@
-[Home](Home)
+## [Home](Home)
 
-[Getting Started](Getting-Started)
+## [Getting Started](Getting-Started)
 
-[Core Features](Core-Features)
+## [Core Features](Core-Features)
 
-[Advanced Features](Advanced-Features)
+## [Advanced Features](Advanced-Features)
 
-[Troubleshooting and FAQs](Troubleshooting-and-FAQs)
+## [Troubleshooting and FAQs](Troubleshooting-and-FAQs)
 
-[Appendices](Appendices)
+## [Appendices](Appendices)
