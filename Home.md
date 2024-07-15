@@ -19,3 +19,7 @@ This guide is intended for:
 - **New Users**: Individuals or teams new to CloudApp who need guidance on how to set up and start using the application.
 - **Experienced Users**: Users who are familiar with the basics but want to explore advanced features and integrations.
 - **IT Professionals**: Technical staff responsible for implementing and supporting CloudApp within their organizations.
+
+[Next: Getting Started](./Getting-Started)
+
+
