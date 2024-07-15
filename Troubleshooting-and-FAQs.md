@@ -96,3 +96,6 @@ To contact support:
 1. Click on your profile icon at the top right corner.
 2. Select "Help Center" from the dropdown menu.
 3. Click on "Contact Support" and fill out the support form.
+
+[Next: Appendices](./Appendices)
+
