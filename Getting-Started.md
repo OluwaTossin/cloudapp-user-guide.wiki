@@ -84,3 +84,6 @@ Once logged in, you will be greeted by the CloudApp dashboard. The user interfac
   - Add comments to files or tasks to provide feedback or updates.
 - **Real-Time Editing:**
   - Collaborate on documents or files in real-time, with changes visible to all team members.
+
+[Next: Core Features](./Core-Features)
+
