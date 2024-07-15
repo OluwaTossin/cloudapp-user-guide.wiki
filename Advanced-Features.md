@@ -125,6 +125,14 @@ CloudApp provides a robust API that allows you to automate various tasks and int
    
    ![Generate API Key](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Generating%20API%20Keys.png)
 
+#### Automate File Uploads:
+
+Use the API to automate the upload of files from other applications or systems.
+
+#### Integration with CI/CD Pipelines:
+
+Integrate CloudApp API with your CI/CD pipeline to upload build artifacts or logs.
+
 #### Example API Usage:
 
 **Authentication:**
@@ -140,5 +148,27 @@ CloudApp provides a robust API that allows you to automate various tasks and int
   "body": {
     "username": "your_email@example.com",
     "password": "your_password"
+  }
+}
+
+#### Uploading a File:
+{
+  "method": "POST",
+  "url": "https://api.cloudapp.com/v1/files",
+  "headers": {
+    "Authorization": "Bearer YOUR_API_KEY",
+    "Content-Type": "multipart/form-data"
+  },
+  "body": {
+    "file": "path/to/your/file.txt"
+  }
+}
+
+#### Fetching File Details:
+{
+  "method": "GET",
+  "url": "https://api.cloudapp.com/v1/files/FILE_ID",
+  "headers": {
+    "Authorization": "Bearer YOUR_API_KEY"
   }
 }
