@@ -123,3 +123,5 @@ CloudApp offers a variety of collaboration tools to enhance teamwork and communi
   - Filter the feed by user, date, or type of activity.
   
    ![Activity Feed](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Activity%20Feed.png)
+
+[Next: Advanced Features](./Advanced-Features)
