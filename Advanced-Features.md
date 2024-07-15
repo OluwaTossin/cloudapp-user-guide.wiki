@@ -172,3 +172,6 @@ Integrate CloudApp API with your CI/CD pipeline to upload build artifacts or log
     "Authorization": "Bearer YOUR_API_KEY"
   }
 }
+
+
+[Next: Troubleshooting and FAQs](./Troubleshooting-and-FAQs)
