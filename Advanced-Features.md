@@ -1,0 +1,144 @@
+## 4. Advanced Features
+
+### Integration with Third-Party Services
+
+CloudApp supports seamless integration with a variety of third-party services such as Google Drive, Dropbox, and other cloud storage solutions. These integrations enhance the functionality of CloudApp and provide a unified platform for managing all your files and projects.
+
+#### Integrating Google Drive:
+
+1. **Navigate to Integrations:**
+   - Click on the "Integrations" tab in the navigation bar.
+   
+   ![Integrations Tab](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Navigate%20to%20Integrations.png)
+
+2. **Select Google Drive:**
+   - Scroll through the list of available integrations and select "Google Drive".
+   
+   ![Google Drive Integration](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Google%20Drive.png)
+
+3. **Authorize CloudApp:**
+   - Click on "Connect" and follow the authorization prompts to grant CloudApp access to your Google Drive account.
+   - Enter your Google credentials and click "Allow".
+   
+   ![Google Drive Authorization](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Authorize%20CloudApp.png)
+
+4. **Access Google Drive Files:**
+   - Once connected, you can access your Google Drive files directly from CloudApp.
+   - Navigate to the "Files" tab and click on "Google Drive" to view and manage your Google Drive files within CloudApp.
+   
+   ![Google Drive Files in CloudApp](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Access%20Google%20Drive%20Files.png)
+
+#### Integrating Dropbox:
+
+1. **Navigate to Integrations:**
+   - Click on the "Integrations" tab in the navigation bar.
+   
+   ![Integrations Tab](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Navigate%20to%20Integrations.png)
+
+2. **Select Dropbox:**
+   - Scroll through the list of available integrations and select "Dropbox".
+   
+   ![Dropbox Integration](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Select%20Dropbox.png)
+
+3. **Authorize CloudApp:**
+   - Click on "Connect" and follow the authorization prompts to grant CloudApp access to your Dropbox account.
+   - Enter your Dropbox credentials and click "Allow".
+   
+   ![Dropbox Authorization](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Authorize%20CloudApp.png)
+
+4. **Access Dropbox Files:**
+   - Once connected, you can access your Dropbox files directly from CloudApp.
+   - Navigate to the "Files" tab and click on "Dropbox" to view and manage your Dropbox files within CloudApp.
+   
+   ![Dropbox Files in CloudApp](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Access%20Dropbox%20Files.png)
+
+### Customizing User Settings and Preferences
+
+Customizing your user settings and preferences in CloudApp allows you to tailor the platform to better suit your workflow and personal preferences. 
+
+#### Accessing User Settings:
+
+1. **Navigate to Profile Menu:**
+   - Click on your profile icon located at the top right corner of the dashboard.
+   - Select "Settings" from the dropdown menu.
+   
+   ![Profile Menu](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Profile%20Menu.png)
+
+#### General Settings:
+
+- **Update Profile Information:**
+  - Edit your name, email address, and profile picture.
+  - Click "Save Changes" to update your profile information.
+  
+   ![General Settings](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/General%20Settings.png)
+
+- **Change Password:**
+  - Click on "Change Password" and follow the prompts to update your password.
+  
+   ![Change Password](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Change%20Password.png)
+
+#### Notification Settings:
+
+- **Email Notifications:**
+  - Customize which activities trigger email notifications (e.g., project updates, comments).
+  - Toggle the notification settings on or off as needed.
+  
+   ![Email Notifications](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Email%20Notifications.png)
+
+- **Push Notifications:**
+  - Manage push notification preferences for real-time alerts.
+  
+   ![Push Notifications](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Push%20Notifications.png)
+
+#### Integration Settings:
+
+- **Manage Integrations:**
+  - View and manage all third-party integrations.
+  - Disconnect or reconnect services as needed.
+  
+   ![Integration Settings](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Integration%20Settings.png)
+
+#### Theme Settings:
+
+- **Customize Theme:**
+  - Switch between light and dark themes based on your preference.
+  - Adjust the appearance settings to enhance your user experience.
+  
+   ![Theme Settings](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Theme%20Settings.png)
+
+### Utilizing API for Automation
+
+CloudApp provides a robust API that allows you to automate various tasks and integrate CloudApp functionalities into your own applications. Here’s how you can get started with the CloudApp API:
+
+#### Getting Started with the API:
+
+1. **API Documentation:**
+   - Access the CloudApp API documentation at [CloudApp API Docs](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/API%20Documentation.png).
+   - Review the available endpoints and authentication methods.
+   
+   ![API Documentation](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/API%20Documentation.png)
+
+2. **Generating API Keys:**
+   - Navigate to the "Settings" tab and select "API Keys".
+   - Click on "Generate New API Key" and provide a name for the key.
+   - Copy the generated API key and store it securely.
+   
+   ![Generate API Key](https://github.com/OluwaTossin/cloudapp-user-guide-images/blob/main/Generating%20API%20Keys.png)
+
+#### Example API Usage:
+
+**Authentication:**
+
+```json
+{
+  "method": "POST",
+  "url": "https://api.cloudapp.com/v1/authenticate",
+  "headers": {
+    "Authorization": "Bearer YOUR_API_KEY",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "username": "your_email@example.com",
+    "password": "your_password"
+  }
+}
