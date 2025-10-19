@@ -1,8 +1,67 @@
-## 5. Troubleshooting and FAQs
+# Troubleshooting and FAQs - Enhanced Documentation Available
 
-### Common Issues and Solutions
+⚠️ **This content has been enhanced and moved to the main documentation with comprehensive problem-solving guides and professional formatting.**
 
-Here are some common issues you might encounter while using CloudApp, along with their solutions:
+## 📖 Access Enhanced Support Documentation
+
+For detailed, professionally-structured troubleshooting and support documentation, please visit:
+
+**[🛠 Complete Support Guide](https://github.com/OluwaTossin/cloudapp-user-guide/tree/main/docs/support)**
+
+### Enhanced Content Includes:
+
+- **[Comprehensive Troubleshooting Guide](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/support/troubleshooting.md)**
+  - Critical issues requiring immediate action
+  - Common technical problems with step-by-step solutions
+  - Browser and platform-specific troubleshooting
+  - Performance optimization techniques
+  - Diagnostic tools and self-service resources
+
+- **[Frequently Asked Questions](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/support/faq.md)**
+  - Comprehensive FAQ database
+  - Categorized by feature area
+  - Quick answer format with detailed explanations
+  - Search-optimized content
+  - Regular updates based on user feedback
+
+- **[Getting Help & Contact Support](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/support/contact.md)**
+  - Multiple support channels and contact methods
+  - Support ticket creation guidelines
+  - Community resources and forums
+  - Self-service tools and resources
+  - Escalation procedures for critical issues
+
+## 🚀 What's Enhanced
+
+The new support documentation provides:
+- **Categorized Problem Solving**: Issues organized by type and urgency
+- **Visual Troubleshooting**: Screenshots and step-by-step visual guides
+- **Professional Structure**: Logical flow from problem identification to resolution
+- **Prevention Focus**: Best practices to avoid common issues
+- **Multiple Solutions**: Alternative approaches for different scenarios
+- **Accessibility**: Screen reader compatible with clear navigation
+
+## 🔍 Advanced Diagnostic Tools
+
+Enhanced troubleshooting includes:
+- Built-in diagnostic utilities
+- Performance monitoring tools
+- Connection testing procedures
+- Error log analysis guides
+- System compatibility checks
+
+## 📞 Support Channels
+
+Comprehensive support options:
+- Priority support procedures
+- Community forums and discussions
+- Video tutorials and walkthroughs
+- Knowledge base and documentation
+- Direct contact methods and escalation
+
+---
+
+*This wiki page is maintained for historical reference. Please use the enhanced documentation linked above for the most current, comprehensive, and professionally-formatted troubleshooting and support information.*
 
 **Issue 1: Unable to Log In**
 

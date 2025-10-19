@@ -1,8 +1,65 @@
-## 3. Core Features
+# Core Features - Enhanced Documentation Available
 
-### Dashboard Overview
+⚠️ **This content has been enhanced and moved to the main documentation with improved organization and professional formatting.**
 
-The CloudApp dashboard is your central hub for managing projects, files, and collaboration. It is designed to provide quick access to all the core functionalities and streamline your workflow.
+## 📖 Access Enhanced Core Features Documentation
+
+For comprehensive, professionally-structured core features documentation, please visit:
+
+**[📊 Complete User Guide](https://github.com/OluwaTossin/cloudapp-user-guide/tree/main/docs/user-guide)**
+
+### Enhanced Content Includes:
+
+- **[Dashboard & Navigation](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/user-guide/dashboard.md)**
+  - Complete dashboard layout explanation
+  - Advanced navigation techniques
+  - Customization options and productivity features
+  - Activity feed management
+  - Search functionality and keyboard shortcuts
+
+- **[Project Management](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/user-guide/projects.md)**
+  - Comprehensive project creation guide
+  - Team member management and roles
+  - File organization best practices
+  - Project templates and workflows
+  - Analytics and reporting
+
+- **[File Management](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/user-guide/files.md)**
+  - Advanced file upload and organization
+  - Version control and history
+  - Sharing and collaboration features
+  - File security and permissions
+  - Bulk operations and automation
+
+- **[Collaboration Features](https://github.com/OluwaTossin/cloudapp-user-guide/blob/main/docs/user-guide/collaboration.md)**
+  - Real-time editing and commenting
+  - Team communication tools
+  - Workflow management
+  - Notification systems
+  - Cross-platform collaboration
+
+## 🚀 What's Enhanced
+
+The new documentation provides:
+- **Comprehensive Coverage**: Detailed explanations of all core features
+- **Visual Learning**: High-quality screenshots with step-by-step guidance
+- **Professional Structure**: Logical organization following user workflows
+- **Accessibility**: Screen reader compatible with proper heading hierarchy
+- **Cross-References**: Easy navigation between related features and concepts
+- **Best Practices**: Professional tips for optimal productivity
+
+## 📱 Mobile and Cross-Platform
+
+Enhanced guides also cover:
+- Mobile app functionality and optimization
+- Cross-platform synchronization
+- Offline capabilities
+- Performance optimization
+- Integration with other productivity tools
+
+---
+
+*This wiki page is maintained for historical reference. Please use the enhanced documentation linked above for the most current, comprehensive, and professionally-formatted information.*
 
 **Main Sections:**
 
